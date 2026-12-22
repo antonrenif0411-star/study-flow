@@ -1,0 +1,16 @@
+[
+  {
+    "id": "note-1",
+    "title": "Graph Traversal & Shortest Paths",
+    "course": "CS 201 · Algorithms",
+    "content": "BFS uses a queue and finds shortest paths in unweighted graphs in O(V + E). DFS uses a stack/recursion for topological sort and cycle detection. Dijkstra uses a min-priority queue for non-negative edge weights in O((V + E) log V).",
+    "updatedAt": "2026-12-17T06:53:52.085Z"
+  },
+  {
+    "id": "note-2",
+    "title": "Integration Techniques Cheat Sheet",
+    "course": "MATH 104 · Calculus II",
+    "content": "Integration by parts follows LIATE (Logarithmic, Inverse trig, Algebraic, Trigonometric, Exponential): ∫u dv = uv - ∫v du. Use trig substitution for sqrt(a^2 - x^2), sqrt(a^2 + x^2), and sqrt(x^2 - a^2).",
+    "updatedAt": "2026-12-17T06:53:52.085Z"
+  }
+]

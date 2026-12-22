@@ -1,0 +1,47 @@
+[
+  {
+    "id": "task-1",
+    "title": "Submit Data Structures Lab Report",
+    "course": "CS 201 · Algorithms",
+    "dueDate": "2026-12-19",
+    "priority": "High",
+    "completed": false,
+    "createdAt": "2026-12-17T06:11:00.074Z"
+  },
+  {
+    "id": "task-2",
+    "title": "Revise Calculus Integration Problem Set",
+    "course": "MATH 104 · Calculus II",
+    "dueDate": "2026-12-20",
+    "priority": "Medium",
+    "completed": false,
+    "createdAt": "2026-12-17T06:11:00.074Z"
+  },
+  {
+    "id": "task-3",
+    "title": "Annotate Research Paper on Neural Attention",
+    "course": "AI 310 · Machine Learning",
+    "dueDate": "2026-12-22",
+    "priority": "Medium",
+    "completed": false,
+    "createdAt": "2026-12-17T06:11:00.074Z"
+  },
+  {
+    "id": "task-4",
+    "title": "Complete Thermodynamics Quiz Prep",
+    "course": "PHY 112 · Applied Physics",
+    "dueDate": "2026-12-18",
+    "priority": "High",
+    "completed": true,
+    "createdAt": "2026-12-17T06:11:00.074Z"
+  },
+  {
+    "id": "task-5",
+    "title": "Draft Literature Review Outline",
+    "course": "ENG 205 · Academic Writing",
+    "dueDate": "2026-12-23",
+    "priority": "Low",
+    "completed": true,
+    "createdAt": "2026-12-17T06:11:00.074Z"
+  }
+]

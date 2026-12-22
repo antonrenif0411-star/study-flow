@@ -1,0 +1,30 @@
+[
+  {
+    "id": "course-1",
+    "code": "CS 201",
+    "name": "Data Structures & Algorithms",
+    "credits": 4,
+    "score": 91
+  },
+  {
+    "id": "course-2",
+    "code": "MATH 104",
+    "name": "Calculus II",
+    "credits": 4,
+    "score": 86
+  },
+  {
+    "id": "course-3",
+    "code": "AI 310",
+    "name": "Machine Learning Foundations",
+    "credits": 3,
+    "score": 94
+  },
+  {
+    "id": "course-4",
+    "code": "PHY 112",
+    "name": "Applied Physics",
+    "credits": 3,
+    "score": 83
+  }
+]

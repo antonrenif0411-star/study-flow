@@ -1,0 +1,6 @@
+{
+  "name": "StudyFlow",
+  "description": "Student workspace for organizing coursework, tracking assignments, and breaking down study plans with AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

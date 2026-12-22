@@ -1,0 +1,9 @@
+{
+  "name": "StudyFlow",
+  "short_name": "StudyFlow",
+  "description": "Student planner, CGPA calculator, study timer, notes, citations, and AI study hub.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F8F5",
+  "theme_color": "#16866A"
+}
